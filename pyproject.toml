@@ -1,6 +1,6 @@
 [project]
 name = "few-pdf2label"
-version = "2.0.0"
+version = "1.0.0"
 description = "Extract shipping labels from PDFs and format them for 4 × 6 inch printers."
 authors = [{ name = "Carson" }]
 maintainers = [{ name = "FewFewSoft" }]
