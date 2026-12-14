@@ -5,7 +5,7 @@ description = "Extract shipping labels from PDFs and format them for 4 × 6 inch
 authors = [{ name = "Carson" }]
 maintainers = [{ name = "FewFewSoft" }]
 readme = "README.md"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.11"
 dependencies = [
     "numpy>=1.26",
     "opencv-python-headless>=4.10",
