@@ -1,0 +1,6 @@
+QWidget#pdfDropHint {
+    background: transparent;
+    border: 2px dashed #9266B8;
+}
+QLabel {background: transparent; border: none;}
+QLabel#hintHeading {color:#F5EFFA;font-size:13px;font-weight:600;}

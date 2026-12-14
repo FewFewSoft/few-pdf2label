@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ActionsPanel</class>
+ <widget class="QFrame" name="actionsPanel">
+  <layout class="QVBoxLayout" name="actionsLayout">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>19</number>
+   </property>
+   <property name="spacing">
+    <number>8</number>
+   </property>
+   <item>
+    <layout class="QVBoxLayout" name="controlsLayout" stretch="0,0,0,1,0">
+     <property name="leftMargin">
+      <number>16</number>
+     </property>
+     <property name="topMargin">
+      <number>0</number>
+     </property>
+     <property name="rightMargin">
+      <number>16</number>
+     </property>
+     <property name="bottomMargin">
+      <number>0</number>
+     </property>
+     <property name="spacing">
+      <number>8</number>
+     </property>
+     <item>
+      <layout class="QVBoxLayout" name="selectionLayout">
+       <item>
+        <widget class="QLabel" name="selectionTitle">
+         <property name="text">
+          <string>Selection</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="selectionButtons">
+         <item>
+          <widget class="QPushButton" name="autoButton">
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+           <property name="text">
+            <string>Auto</string>
+           </property>
+           <property name="compact" stdset="0">
+            <bool>true</bool>
+           </property>
+           <attribute name="buttonGroup">
+            <string notr="true">selectionGroup</string>
+           </attribute>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="manualButton">
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+           <property name="text">
+            <string>Manual</string>
+           </property>
+           <property name="compact" stdset="0">
+            <bool>true</bool>
+           </property>
+           <attribute name="buttonGroup">
+            <string notr="true">selectionGroup</string>
+           </attribute>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="clearButton">
+           <property name="text">
+            <string>Clear</string>
+           </property>
+           <property name="toolTip">
+            <string>Clear selection</string>
+           </property>
+           <property name="accessibleName">
+            <string>Clear selection</string>
+           </property>
+           <property name="compact" stdset="0">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="rotationLayout">
+       <item>
+        <widget class="QLabel" name="rotationTitle">
+         <property name="text">
+          <string>Rotate</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="rotationButtons">
+         <item>
+          <widget class="QPushButton" name="rotateLeftButton">
+           <property name="text">
+            <string>Left</string>
+           </property>
+           <property name="compact" stdset="0">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="rotateRightButton">
+           <property name="text">
+            <string>Right</string>
+           </property>
+           <property name="compact" stdset="0">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QHBoxLayout" name="previewHeader" stretch="1,0,0,0,0">
+       <property name="spacing">
+        <number>4</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="previewTitle">
+         <property name="text">
+          <string>Preview</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="previewZoomOutButton">
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+         <property name="text">
+          <string>−</string>
+         </property>
+         <property name="accessibleName">
+          <string>Zoom out</string>
+         </property>
+         <property name="toolTip">
+          <string>Zoom out</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="previewZoomInButton">
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+         <property name="text">
+          <string>+</string>
+         </property>
+         <property name="accessibleName">
+          <string>Zoom in</string>
+         </property>
+         <property name="toolTip">
+          <string>Zoom in</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="previewActualButton">
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+         <property name="text">
+          <string>100%</string>
+         </property>
+         <property name="accessibleName">
+          <string>Reset to approximate physical print size (100%)</string>
+         </property>
+         <property name="toolTip">
+          <string>Reset to approximate physical print size (100%)</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="previewFitButton">
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+         <property name="text">
+          <string></string>
+         </property>
+         <property name="accessibleName">
+          <string>Fit the whole label in the preview</string>
+         </property>
+         <property name="toolTip">
+          <string>Fit the whole label in the preview</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="LabelPreview" name="labelPreview" />
+     </item>
+     <item>
+      <widget class="QPushButton" name="accentButton">
+       <property name="text">
+        <string>Export PDF</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>LabelPreview</class>
+   <extends>QLabel</extends>
+   <header>app.widgets.label_preview</header>
+  </customwidget>
+ </customwidgets>
+ <buttongroups>
+  <buttongroup name="selectionGroup"/>
+ </buttongroups>
+</ui>

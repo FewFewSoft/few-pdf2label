@@ -18,3 +18,8 @@ Thumbs.db
 
 # Input/output documents
 *.pdf
+!/samples/*.pdf
+*:Zone.Identifier
+
+# Personal configuration
+/conf/config.json

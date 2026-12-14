@@ -1,0 +1,6 @@
+QToolTip {
+    background-color: #292235;
+    color: #F5EFFA;
+    border: 1px solid #695879;
+    padding: 5px 8px;
+}

@@ -1,0 +1,5 @@
+QFrame#notificationBanner {border:1px solid;}
+QFrame#notificationBanner[severity="success"] {background:#243c35; border-color:#598d78;}
+QFrame#notificationBanner[severity="warning"] {background:#40351f; border-color:#a38a4a;}
+QFrame#notificationBanner[severity="error"] {background:#432832; border-color:#ab6478;}
+QFrame#notificationBanner QLabel {color:#f5efff; background:transparent;}

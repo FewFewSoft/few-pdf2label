@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>NotificationBanner</class>
+ <widget class="QFrame" name="notificationBanner">
+  <layout class="QHBoxLayout" name="bannerLayout" stretch="1,0">
+   <item>
+    <widget class="QLabel" name="message">
+     <property name="textFormat">
+      <enum>Qt::TextFormat::RichText</enum>
+     </property>
+     <property name="textInteractionFlags">
+      <set>Qt::TextInteractionFlag::TextBrowserInteraction</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Ignored" vsizetype="Preferred">
+       <horstretch>0</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+    </widget>
+   </item>
+   <item alignment="Qt::AlignmentFlag::AlignTop">
+    <widget class="QPushButton" name="closeButton">
+     <property name="text">
+      <string>×</string>
+     </property>
+     <property name="toolTip">
+      <string>Dismiss notification</string>
+     </property>
+     <property name="accessibleName">
+      <string>Dismiss notification</string>
+     </property>
+     <property name="compact" stdset="0">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>

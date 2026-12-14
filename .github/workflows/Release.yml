@@ -1,0 +1,19 @@
+name: Release
+
+on:
+    push:
+        tags:
+            "*"
+
+jobs:
+    release:
+        runs-on: ubuntu-latest
+        permissions:
+          contents: write
+        steps:
+        - name: Upload as release
+          uses: softprops/action-gh-release@v3
+          with:
+            draft: true
+          env:
+            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,87 @@
+[project]
+name = "few-pdf2label"
+version = "2.0.0"
+description = "Extract shipping labels from PDFs and format them for 4 × 6 inch printers."
+authors = [{ name = "Carson" }]
+maintainers = [{ name = "FewFewSoft" }]
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "opencv-python-headless>=4.10",
+    "pillow>=10.0",
+    "pymupdf>=1.24",
+    "pyside6>=6.7",
+]
+
+[project.gui-scripts]
+few-pdf2label = "app.main:main"
+
+[dependency-groups]
+dev = [
+    "black>=25.1.0",
+    "pre-commit>=4.6.1",
+    "pylint>=3.3.6",
+    "pyright[nodejs]>=1.1.411",
+    "pytest",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+ignore-vcs = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/app",
+    "/assets/references/LICENSE",
+    "/assets/references/assets/elfew-pointing.png",
+    "/scripts",
+    "/specs",
+    "/tests",
+    "/LICENSE",
+    "/README.md",
+    "/pyproject.toml",
+    "/uv.lock",
+]
+
+[tool.black]
+line-length = 120
+force-exclude = '/app/ui/generated/ui_.*\.py$'
+
+[tool.pylint.main]
+extension-pkg-allow-list = ["PySide6"]
+ignore-paths = ['(^|.*[/\\])app[/\\]ui[/\\]generated[/\\]ui_[^/\\]+[.]py$']
+
+[tool.pylint.typecheck]
+# OpenCV exports these members dynamically, and Qt exposes bound signals at runtime.
+generated-members = ['cv2\..*', '.*\.(clicked|currentIndexChanged|currentRowChanged)\.connect']
+
+[tool.pylint.basic]
+good-names = ["resizeEvent", "mousePressEvent", "mouseMoveEvent", "mouseReleaseEvent", "dragEnterEvent", "dragMoveEvent", "dropEvent"]
+
+[tool.pylint.format]
+max-line-length = 120
+
+[tool.pylint.messages_control]
+disable = [
+    "missing-docstring",
+    "too-many-locals",
+    "duplicate-code",
+]
+
+[tool.pyright]
+include = ["app", "tests", "scripts"]
+exclude = ["app/ui/generated/ui_*.py"]
+typeCheckingMode = "strict"
+reportUnknownVariableType = "warning"
+reportUnknownMemberType = "warning"
+reportAttributeAccessIssue = "warning"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

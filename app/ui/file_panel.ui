@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FilePanel</class>
+ <widget class="QWidget" name="FilePanel">
+  <property name="minimumSize">
+   <size>
+    <width>255</width>
+    <height>0</height>
+   </size>
+  </property>
+  <layout class="QVBoxLayout" name="fileLayout" stretch="1,0">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <property name="spacing">
+    <number>8</number>
+   </property>
+   <item>
+    <widget class="PdfDropList" name="fileList">
+     <property name="horizontalScrollBarPolicy">
+      <enum>Qt::ScrollBarPolicy::ScrollBarAlwaysOff</enum>
+     </property>
+     <property name="textElideMode">
+      <enum>Qt::TextElideMode::ElideRight</enum>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="fileButtons">
+     <item>
+      <widget class="QPushButton" name="accentButton">
+       <property name="toolTip">
+        <string>Add PDFs</string>
+       </property>
+       <property name="accessibleName">
+        <string>Add PDFs</string>
+       </property>
+       <property name="compact" stdset="0">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="removeButton">
+       <property name="toolTip">
+        <string>Remove selected PDF</string>
+       </property>
+       <property name="accessibleName">
+        <string>Remove selected PDF</string>
+       </property>
+       <property name="compact" stdset="0">
+        <bool>true</bool>
+       </property>
+       <property name="enabled">
+        <bool>false</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="headerStretch">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeType">
+        <enum>QSizePolicy::Policy::Expanding</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>0</width>
+         <height>0</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="settingsButton">
+       <property name="toolTip">
+        <string>Settings</string>
+       </property>
+       <property name="accessibleName">
+        <string>Settings</string>
+       </property>
+       <property name="compact" stdset="0">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>PdfDropList</class>
+   <extends>QListWidget</extends>
+   <header>app.widgets.pdf_drop_list</header>
+  </customwidget>
+ </customwidgets>
+</ui>

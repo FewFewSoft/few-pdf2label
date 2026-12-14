@@ -1,0 +1,10 @@
+QFrame#actionsPanel {background:#292235;border:1px solid #41364F;}
+QPushButton#previewZoomOutButton, QPushButton#previewZoomInButton, QPushButton#previewFitButton {
+    padding: 5px 3px; min-width: 16px; max-width: 16px;
+}
+QPushButton#previewActualButton {
+    padding: 5px 4px; min-width: 40px; max-width: 40px;
+}
+QLabel#selectionTitle, QLabel#rotationTitle, QLabel#previewTitle {
+    color:#F5EFFA;font-size:15px;font-weight:700;border:0;
+}

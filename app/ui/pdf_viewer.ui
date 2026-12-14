@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PDFViewer</class>
+ <widget class="QWidget" name="PDFViewer">
+  <layout class="QVBoxLayout" name="sourceLayout">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <property name="spacing">
+    <number>8</number>
+   </property>
+   <item>
+    <layout class="QGridLayout" name="sourceHeader" columnstretch="0,0,1,0">
+     <item row="0" column="0" alignment="Qt::AlignmentFlag::AlignLeft">
+      <layout class="QHBoxLayout" name="pagination">
+       <item>
+        <widget class="QPushButton" name="previousButton">
+         <property name="text">
+          <string>‹</string>
+         </property>
+         <property name="toolTip">
+          <string>Previous page</string>
+         </property>
+         <property name="accessibleName">
+          <string>Previous page</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QSpinBox" name="pageNumber">
+         <property name="accessibleName">
+          <string>Page number</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignmentFlag::AlignCenter</set>
+         </property>
+         <property name="buttonSymbols">
+          <enum>QAbstractSpinBox::ButtonSymbols::NoButtons</enum>
+         </property>
+         <property name="keyboardTracking">
+          <bool>false</bool>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="nextButton">
+         <property name="text">
+          <string>›</string>
+         </property>
+         <property name="toolTip">
+          <string>Next page</string>
+         </property>
+         <property name="accessibleName">
+          <string>Next page</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item row="0" column="1" alignment="Qt::AlignmentFlag::AlignLeft">
+      <layout class="QHBoxLayout" name="rotationControls">
+       <item>
+        <widget class="QPushButton" name="rotateSourceLeftButton">
+         <property name="text">
+          <string>Left</string>
+         </property>
+         <property name="toolTip">
+          <string>Rotate source page left</string>
+         </property>
+         <property name="accessibleName">
+          <string>Rotate source page left</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="rotateSourceRightButton">
+         <property name="text">
+          <string>Right</string>
+         </property>
+         <property name="toolTip">
+          <string>Rotate source page right</string>
+         </property>
+         <property name="accessibleName">
+          <string>Rotate source page right</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item row="0" column="3" alignment="Qt::AlignmentFlag::AlignRight">
+      <layout class="QHBoxLayout" name="navigationControls">
+       <item>
+        <widget class="QPushButton" name="cursorButton">
+         <property name="toolTip">
+          <string>Pointer: select, move or resize a crop</string>
+         </property>
+         <property name="accessibleName">
+          <string>Pointer: select, move or resize a crop</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <property name="checked">
+          <bool>true</bool>
+         </property>
+         <attribute name="buttonGroup">
+          <string notr="true">pointerModeGroup</string>
+         </attribute>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="handButton">
+         <property name="toolTip">
+          <string>Pan the source PDF</string>
+         </property>
+         <property name="accessibleName">
+          <string>Pan the source PDF</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <attribute name="buttonGroup">
+          <string notr="true">pointerModeGroup</string>
+         </attribute>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="zoomOutButton">
+         <property name="text">
+          <string>−</string>
+         </property>
+         <property name="toolTip">
+          <string>Zoom out</string>
+         </property>
+         <property name="accessibleName">
+          <string>Zoom out</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="zoomInButton">
+         <property name="text">
+          <string>+</string>
+         </property>
+         <property name="toolTip">
+          <string>Zoom in</string>
+         </property>
+         <property name="accessibleName">
+          <string>Zoom in</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="zoomPercentButton">
+         <property name="text">
+          <string>100%</string>
+         </property>
+         <property name="toolTip">
+          <string>Actual size (100%)</string>
+         </property>
+         <property name="accessibleName">
+          <string>Actual size (100%)</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="fitButton">
+         <property name="toolTip">
+          <string>Fit page to view</string>
+         </property>
+         <property name="accessibleName">
+          <string>Fit page to view</string>
+         </property>
+         <property name="compact" stdset="0">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <buttongroups>
+  <buttongroup name="pointerModeGroup"/>
+ </buttongroups>
+</ui>

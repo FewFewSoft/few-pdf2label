@@ -1,0 +1,4 @@
+PDFViewer > QSpinBox#pageNumber { padding: 6px 8px; }
+PDFViewer > QPushButton#cursorButton:checked:enabled, PDFViewer > QPushButton#handButton:checked:enabled {
+    background: #8948CF; border-color: #B98BEB;
+}
